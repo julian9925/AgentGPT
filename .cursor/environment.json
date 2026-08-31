@@ -1,0 +1,13 @@
+{
+  "name": "AgentGPT",
+  "install": "bash .cursor/install.sh",
+  "start": "bash .cursor/setup-local-env.sh",
+  "terminals": [
+    {
+      "name": "dev server",
+      "description": "AgentGPT Next.js dev server on http://localhost:3000. Reconciles the local .env / SQLite datasource first, then runs `npm run dev`.",
+      "command": "bash .cursor/setup-local-env.sh && npm run dev"
+    }
+  ],
+  "ports": [{ "name": "web server", "port": 3000 }]
+}
